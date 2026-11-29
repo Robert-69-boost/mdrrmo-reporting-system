@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Report Incident</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>Emergency Report</h2>
+
+    <form>
+        <p id="gps"></p>
+        <input id="fullname" type="text" placeholder="Full Name">
+
+        <input id="contact" type="text" placeholder="Contact Number">
+
+        <select id="incident">
+            <option>Flood</option>
+            <option>Fire</option>
+            <option>Vehicular Accident</option>
+            <option>Rescue Request</option>
+            <option>Medical Emergency</option>
+        </select>
+
+        <textarea id="description" placeholder="Describe the incident"></textarea>
+
+        <br><br>
+
+        <input id="photo" type="file" accept="image/*">
+
+        <img id="preview" class="preview-image">
+        <br><br>
+
+        <button type="button" onclick="submitReport()">
+            Submit Report
+        </button>
+
+    </form>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
